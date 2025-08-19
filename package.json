@@ -1,0 +1,14 @@
+{
+    "name": "taskblade",
+    "version": "1.0.0",
+    "description": "Swiss-knife CLI for quick file tasks",
+    "bin": {
+        "taskblade": "./bin/taskblade.js"
+    },
+    "type": "module",
+    "license": "MIT",
+    "dependencies": {
+        "commander": "^12.0.0",
+        "glob": "^11.0.0"
+    }
+}
